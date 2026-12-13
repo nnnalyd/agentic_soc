@@ -1,0 +1,6 @@
+networkx>=3.0
+matplotlib>=3.5
+
+# Optional: enables hierarchical "dot" graph layout in visualise.py.
+# Without it the code falls back to a spring layout automatically.
+# pygraphviz>=1.11

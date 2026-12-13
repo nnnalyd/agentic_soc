@@ -1,0 +1,25 @@
+# ── Course-admin files (excluded from the public technical repo) ──
+04-Contribution Table/
+05-Work Summary/
+06-Peer Review/
+Milestone-C.zip
+
+# ── Pipeline runtime output ──
+02-Code/causal-soc/output/
+**/injected_*.json
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── OS / editor cruft ──
+.DS_Store
+Thumbs.db
+desktop.ini
+.obsidian/
+.vscode/
+.idea/
