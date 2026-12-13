@@ -71,6 +71,11 @@ Sample outputs (reports and the rendered causal graph) are in
 [`03-Result/`](03-Result/), and the full written report is in
 [`01-Subject Report/`](01-Subject%20Report/).
 
+![Causal attack graph (IP-centric)](03-Result/graph.png)
+
+*The reconstructed causal attack graph: severity-coloured host nodes linked
+by typed causal edges (e.g. `scan_to_exploit`, `creds_enable_pivot`).*
+
 ## Running it
 
 Requires Python 3.10+ (uses `X | None` type syntax).
